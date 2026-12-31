@@ -1,0 +1,9 @@
+merge_protections:
+  - name: rule-a
+    if: true
+    success_conditions:
+      - author = @vpa96032
+  - name: rule-e
+    if: true
+    success_conditions:
+      - author = @vpe96032
